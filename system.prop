@@ -1,0 +1,11 @@
+# Audio Enhancer Lite tweaks
+audio.offload.disable=1
+persist.audio.fluence.voicecall=true
+persist.audio.fluence.voicerec=true
+persist.audio.fluence.speaker=true
+ro.audio.samplerate=48000
+ro.audio.pcm.samplerate=48000
+ro.audio.pcm.channels=2
+ro.audio.pcm.bit_per_sample=24
+ro.config.media_vol_steps=30
+ro.config.vc_call_vol_steps=10

@@ -1,0 +1,8 @@
+#!/sbin/sh
+# Magisk dummy installer
+OUTFD=$2
+ZIPFILE=$3
+ui_print() { echo -e "ui_print $1
+ui_print" >> $OUTFD; }
+ui_print "Installing Audio Enhancer Lite..."
+exit 0
